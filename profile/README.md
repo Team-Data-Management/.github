@@ -27,6 +27,9 @@ Somos a área responsável pelo desenvolvimento de soluções internas voltadas 
 - **Barcode_Checker** - [BarcodeChecker](https://github.com/Team-Data-Management/Barcode_Checker)
 - **Outros_Fabricantes** - [Codigos](https://github.com/Team-Data-Management/OUTROS_FABRICANTES)
 
+### Impactos
+- **Aplicativo de Impactos** - [aplicativo](https://github.com/Team-Data-Management/Impactos)
+
 ### CA
 - **CA_Manager** - [Manager](https://github.com/Team-Data-Management/CA_Manager)
 
